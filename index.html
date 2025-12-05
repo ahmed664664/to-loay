@@ -1,0 +1,255 @@
+<div class="container">
+      <div class="content">
+        <h2>
+          Comment rendre un établissement scolaire plus résistant aux Big Tech
+        </h2>
+        <style>
+      :root {
+        --bg: #071026;
+        --accent: #00e6ff;
+      }
+      html,
+      body {
+        margin: 0;
+        font-family: Inter, Arial;
+        background: linear-gradient(180deg, #02040b, var(--bg));
+        color: #e6f7ff;
+      }
+
+      .header {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        right: 12px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand {
+        background: rgba(255, 255, 255, 0.06);
+        padding: 10px 14px;
+        border-radius: 10px;
+        font-weight: 700;
+        color: var(--accent);
+      }
+
+      .container {
+        margin-top: 90px;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: 1fr 380px;
+        gap: 20px;
+      }
+      @media (max-width: 900px) {
+        .container {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .resource,
+      .sidebar-section {
+        background: rgba(255, 255, 255, 0.04);
+        padding: 14px;
+        border-radius: 10px;
+        margin-bottom: 14px;
+      }
+      .resource h3,
+      .sidebar-section h3 {
+        margin: 0 0 6px;
+      }
+      .hint {
+        font-size: 13px;
+        opacity: 0.85;
+      }
+
+      .sidebar {
+        background: rgba(255, 255, 255, 0.04);
+        padding: 14px;
+        border-radius: 10px;
+      }
+      .tip {
+        background: rgba(255, 255, 255, 0.06);
+        padding: 8px;
+        border-radius: 8px;
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+
+      .members-list li {
+        margin-bottom: 4px;
+      }
+
+      .member-card {
+        background: rgba(255, 255, 255, 0.06);
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+      .member-card:hover {
+        background: rgba(255, 255, 255, 0.12);
+      }
+      .competences {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+        font-size: 14px;
+        padding-left: 10px;
+      }
+      .member-card:hover .competences {
+        max-height: 200px;
+      }
+    </style>
+
+        <!-- Content unchanged -->
+        <!-- ... -->
+      </div>
+
+      <aside class="sidebar">
+        <div class="sidebar-section">
+          <h3>Membres</h3>
+          <div class="member-card">
+            <h3>Ahmed Bouafif</h3>
+            <div class="competences">
+              <ul>
+                <li>Développement Back-end</li>
+                <li>Architecture Systèmes</li>
+                <li>Gestion de projet</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Zayd Jaballi</h3>
+            <div class="competences">
+              <ul>
+                <li>UI/UX Design</li>
+                <li>Front-end Web</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Ghassen Trabelsi</h3>
+            <div class="competences">
+              <ul>
+                <li>Développement Mobile</li>
+                <li>Optimisation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Fatma Il haj Ayach</h3>
+            <div class="competences">
+              <ul>
+                <li>Développement Full-Stack</li>
+                <li>Gestion de contenu</li>
+                <li>Rédaction technique</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Lina Zoukar</h3>
+            <div class="competences">
+              <ul>
+                <li>Data Analysis</li>
+                <li>QA Testing</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Wathah Aziz</h3>
+            <div class="competences">
+              <ul>
+                <li>CyberSécurité</li>
+                <li>DevOps</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Azza Bouzir</h3>
+            <div class="competences">
+              <ul>
+                <li>Conception UI</li>
+                <li>Communication</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Mouhamed Abd Allah Goulli</h3>
+            <div class="competences">
+              <ul>
+                <li>Déploiement Serveur</li>
+                <li>Maintenance Systèmes</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Adem Harrabi</h3>
+            <div class="competences">
+              <ul>
+                <li>Développement Web</li>
+                <li>Base de données</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Louay Bouzaabiya</h3>
+            <div class="competences">
+              <ul>
+                <li>Front-end</li>
+                <li>Animations CSS</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Ahmed Mahmoudi</h3>
+            <div class="competences">
+              <ul>
+                <li>Réseaux</li>
+                <li>Infrastructure</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Mariem Toumi</h3>
+            <div class="competences">
+              <ul>
+                <li>Design Graphique</li>
+                <li>Rédaction</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Roua Bin Razough</h3>
+            <div class="competences">
+              <ul>
+                <li>Gestion Agile</li>
+                <li>Documentation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="member-card">
+            <h3>Liyes Saoudi</h3>
+            <div class="competences">
+              <ul>
+                <li>Intégration Web</li>
+                <li>Débogage</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-section">
+          <h3>À propos de nous</h3>
+          <p>
+            Nous sommes des étudiantes et étudiants internes de l’ESSTHS,
+            engagés dans la promotion d’un numérique indépendant, durable et
+            responsable. Dans le cadre du projet « Village Numérique
+            Résistant », nous valorisons l’autonomie technologique et la
+            résistance face aux géants du numérique. Notre mission est de
+            développer des solutions éthiques, libres et accessibles pour
+            renforcer la souveraineté numérique des établissements éducatifs.
+          </p>
+        </div>
+      </aside>
+    </div>
